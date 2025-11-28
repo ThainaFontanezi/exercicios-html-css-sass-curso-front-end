@@ -1,0 +1,13 @@
+@mixin botaoPadrao($cor) {
+  padding: 12px;
+  background-color: salmon;
+  border-radius: 7px;
+}
+
+.btn-confirmar {
+  @include botaoPadrao(#28a745);
+}
+
+.btn-cancelar {
+  @include botaoPadrao(#475447);
+}

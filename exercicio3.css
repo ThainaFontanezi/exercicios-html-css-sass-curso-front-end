@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 8px;
+  background-color: bisque;
+}
+
+h2 {
+  color: blueviolet;
+}
+p {
+  font-size: 32px;
+  gap: 8px;
+}
+
+button {
+  background-color: orchid;
+  border-radius: 12px;
+
+  &:hover {
+    background-color: aqua;
+  }
+}

@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fdfbf7;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+}
+.titulo {
+  color: darkgoldenrod;
+  font-size: 80px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.paragrafo {
+  color: darkgoldenrod;
+  background-color: black;
+  max-width: 500px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.imagem {
+  max-width: 100%;
+  width: 400px;
+  height: 250px; /* Altura fixa apenas para o exemplo */
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  object-fit: cover;
+}
+br {
+  display: none;
+}
+.btn-feche {
+  background-color: #d4af37;
+  color: #fff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 4px 10px rgba(212, 175, 55, 0.3);
+  text-decoration: none;
+}
+.btn-feche:hover {
+  background-color: #bfa132;
+  transform: translateY(-3px);
+}
+.footer {
+  margin-top: 50px;
+  font-size: 0.8rem;
+  color: #999;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 20px;
+  width: 100%;
+  max-width: 600px;
+}
+@media (max-width: 600px) {
+  .titulo {
+    font-size: 1.8rem;
+  }
+  .btn-feche {
+    background-color: blueviolet;
+  }
+}
